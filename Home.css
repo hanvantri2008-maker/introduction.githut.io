@@ -1,0 +1,14 @@
+body {
+    width: 100vw;
+    height: 100vh;
+    background: 
+        linear-gradient(45deg,
+        #355c7d,
+        #6C5B7B,
+        #C06C84);
+}
+.icon {
+    border-radius: 50px;
+    height: 50px;
+    width: 50px;
+}
